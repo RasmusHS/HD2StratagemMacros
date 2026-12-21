@@ -160,7 +160,14 @@
     "demo-force": 40
   },
 
-
+  {
+    "name": "Stone Burner",
+    "category": "Supply",
+    "inputs": [ "Down", "Right", "Up", "Down", "Down" ],
+    "icon": "Stone Burner.svg",
+    "tags": [ "hellbomb", "explosive", "nuke", "anti-tank", "anti-tank 5", "anti-tank 6", "utility belt", "two-handed carry" ],
+    "demo-force": 60
+  },
   {
     "name": "Defoliation Tool",
     "category": "Supply",
@@ -231,6 +238,14 @@
     "inputs": [ "Down", "Right", "Down", "Left", "Up", "Right" ],
     "icon": "Speargun.svg",
     "tags": [ "gas", "support weapon", "anti-tank", "anti-tank 1" ],
+    "demo-force": 30
+  },
+  {
+    "name": "Shield Piercer",
+    "category": "Supply",
+    "inputs": [ "Down", "Up", "Left", "Right", "Down", "Up" ],
+    "icon": "Shield Piercer.svg",
+    "tags": [ "support weapon", "anti-tank", "anti-tank 1", "anti-tank 2", "anti-shield", "guided", "explosive" ],
     "demo-force": 30
   },
   {
@@ -342,7 +357,7 @@
     "category": "Supply",
     "inputs": [ "Down", "Up", "Right", "Down", "Down" ],
     "icon": "Solo Silo.svg",
-    "tags": [ "explosive", "rocket", "expendable", "support weapon", "one-handed", "anti-tank", "anti-tank 3", "anti-tank 5" ],
+    "tags": [ "explosive", "rocket", "expendable", "support weapon", "one-handed", "anti-tank", "anti-tank 3", "anti-tank 5", "utility belt" ],
     "demo-force": 40
   },
   {
@@ -390,7 +405,7 @@
     "category": "Supply",
     "inputs": [ "Down", "Down", "Up", "Down", "Down" ],
     "icon": "Spear.svg",
-    "tags": [ "support weapon", "backpack", "low ergonomics", "stationary reload", "anti-tank", "anti-tank 3" ],
+    "tags": [ "support weapon", "backpack", "low ergonomics", "stationary reload", "anti-tank", "anti-tank 3", "guided" ],
     "demo-force": 40
   },
   {
@@ -406,7 +421,7 @@
     "category": "Supply",
     "inputs": [ "Down", "Down", "Up", "Down", "Right" ],
     "icon": "StA-X3 W.A.S.P. Launcher.svg",
-    "tags": [ "anti-air", "backpack", "support weapon", "low ergonomics", "stationary reload", "anti-tank", "anti-tank 2" ],
+    "tags": [ "anti-air", "backpack", "support weapon", "low ergonomics", "stationary reload", "anti-tank", "anti-tank 2", "guided" ],
     "demo-force": 30
   },
   {
@@ -438,7 +453,7 @@
     "category": "Supply",
     "inputs": [ "Down", "Right", "Up", "Up", "Right", "Up" ],
     "icon": "C4 Pack.svg",
-    "tags": [ "explosive", "backpack", "anti-tank", "anti-tank 3" ],
+    "tags": [ "explosive", "backpack", "anti-tank", "anti-tank 3", "utility belt" ],
     "demo-force": 40
   },
   {
